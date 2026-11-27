@@ -1,0 +1,145 @@
+
+/* Global settings */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f7fb;
+    color: #243247;
+    line-height: 1.7;
+}
+
+/* Header and navigation */
+
+header {
+    background-color: #101c30;
+    color: white;
+    padding: 25px 5%;
+}
+
+header h1 {
+    margin: 0 0 20px;
+    font-size: 28px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    color: #dbeafe;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #60a5fa;
+}
+
+/* Main content */
+
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+/* Homepage introduction */
+
+#home {
+    background-color: #101c30;
+    color: white;
+    padding: 65px 40px;
+    border-radius: 12px;
+}
+
+#home h2 {
+    color: white;
+    font-size: 38px;
+    border: none;
+    margin-top: 0;
+}
+
+#home p {
+    color: #cbd5e1;
+    font-size: 18px;
+    max-width: 800px;
+}
+
+/* Research sections */
+
+section {
+    background-color: white;
+    margin-bottom: 25px;
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid #dce3ed;
+}
+
+section h2 {
+    color: #101c30;
+    font-size: 25px;
+    border-bottom: 2px solid #2563eb;
+    padding-bottom: 10px;
+}
+
+section p {
+    color: #475569;
+}
+
+/* Links */
+
+a {
+    color: #2563eb;
+}
+
+a:focus-visible {
+    outline: 3px solid #60a5fa;
+    outline-offset: 4px;
+}
+
+/* Footer */
+
+footer {
+    background-color: #101c30;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+}
+
+/* Mobile responsive design */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 20px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    #home {
+        padding: 35px 25px;
+    }
+
+    #home h2 {
+        font-size: 28px;
+    }
+
+    section {
+        padding: 20px;
+    }
+}
